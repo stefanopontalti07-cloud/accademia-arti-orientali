@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kung Fu Shaolin e Taiji Quan a Rovereto — Accademia delle Discipline Arti Orientali</title>
+<meta name="description" content="Scuola di arti marziali cinesi a Rovereto dal 2012: Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale per bambini, ragazzi e adulti. Orari, età e lezione di prova su WhatsApp.">
+<!-- PROTOTIPO: noindex finché non c'è il dominio vero e il sì dell'Accademia. Al lancio si toglie
+     questa riga e si riapre robots.txt. -->
+<meta name="robots" content="noindex">
+<!-- Dominio segnaposto: kungfurovereto.it risultava libero il 24/09/2026 (NXDOMAIN al registro .it).
+     Se se ne sceglie un altro va cambiato qui, in og:url, nel JSON-LD, in sitemap.xml e robots.txt. -->
+<link rel="canonical" href="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/">
+<meta name="theme-color" content="#121614">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='6' fill='%23B8321F'/><text x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23ECEEEA' text-anchor='middle'>AO</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Accademia delle Discipline Arti Orientali">
+<meta property="og:title" content="Kung Fu Shaolin e Taiji Quan a Rovereto">
+<meta property="og:description" content="Arti marziali cinesi dal 2012, per bambini, ragazzi e adulti. Si comincia da zero, con una lezione di prova.">
+<meta property="og:url" content="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/">
+<!-- og:image: si genera con `python og.py` (assets/og.jpg, fuori dal repo come tutti i jpg) -->
+<meta property="og:image" content="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Font serviti dal sito, non da Google (vedi siti/DESIGN.md e il caso Panorama del 16/08/2026).
+     Il pennello cinese è un sottoinsieme di Ma Shan Zheng con i soli 13 caratteri usati: 6 KB. -->
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/gloock-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/schibsted-grotesk-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ma-shan-zheng-subset.woff2" crossorigin>
+
+<style>
+@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/gloock-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/gloock-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/fonts/schibsted-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/fonts/schibsted-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Ma Shan Zheng';font-style:normal;font-weight:400;font-display:block;src:url(assets/fonts/ma-shan-zheng-subset.woff2) format('woff2');unicode-range:U+521A, U+529F, U+592A-592B, U+5C11, U+6253, U+6563, U+6781, U+6797, U+67D4, U+6B66, U+6C14}
+
+:root{
+  --ink:#121614;
+  --ink-2:#1B211E;
+  --paper:#ECEEEA;
+  --paper-2:#E0E3DE;
+  --stone:#565D58;
+  --seal:#B8321F;
+  --seal-hover:#9C2917;
+  --seal-bright:#E0553C;
+  --on-ink:#ECEEEA;
+  --on-ink-dim:#B4BBB5;
+  --line:#CDD2CC;
+  --line-dark:#323A35;
+
+  --serif:"Gloock",Georgia,"Times New Roman",serif;
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --brush:"Ma Shan Zheng","Kaiti SC","STKaiti","KaiTi",serif;
+
+  --ease-out-quart:cubic-bezier(0.25,1,0.5,1);
+  --ease-out-quint:cubic-bezier(0.22,1,0.36,1);
+  --ease-out-expo:cubic-bezier(0.16,1,0.3,1);
+
+  --pad:clamp(1rem,5vw,4.5rem);
+  --wide:76rem;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:1.0625rem;line-height:1.6;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:var(--seal);text-decoration-thickness:1px;text-underline-offset:.18em}
+h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance;letter-spacing:-.018em;line-height:1.05;margin:0}
+p{margin:0}
+.wrap{max-width:var(--wide);margin:0 auto;padding-inline:var(--pad)}
+[id]{scroll-margin-top:4.5rem}
+.brush{font-family:var(--brush);font-weight:400;line-height:1;letter-spacing:0}
+
+.skip{position:absolute;left:-9999px;top:0;z-index:99;background:var(--ink);color:var(--on-ink);padding:.7rem 1rem}
+.skip:focus{left:0}
+:focus-visible{outline:2.5px solid var(--seal-bright);outline-offset:3px;border-radius:3px}
+
+/* ---------- bottoni ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  font-family:var(--sans);font-size:1rem;font-weight:650;line-height:1;
+  padding:1rem 1.4rem;border-radius:6px;border:1.5px solid transparent;
+  text-decoration:none;cursor:pointer;
+  transition:background-color 180ms var(--ease-out-quart),border-color 180ms var(--ease-out-quart),color 180ms var(--ease-out-quart),transform 120ms var(--ease-out-quart);
+}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn-seal{background:var(--seal);color:#fff}
+.btn-seal:hover{background:var(--seal-hover)}
+.btn-line{border-color:currentColor;color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.on-ink .btn-line{color:var(--on-ink)}
+.on-ink .btn-line:hover{background:var(--on-ink);color:var(--ink);border-color:var(--on-ink)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn-sm{padding:.7rem 1rem;font-size:.95rem}
+
+/* ---------- header ---------- */
+.site{position:sticky;top:0;z-index:40;background:var(--ink);color:var(--on-ink);border-bottom:1px solid var(--line-dark)}
+.site .bar{display:flex;align-items:center;gap:1.75rem;max-width:var(--wide);margin:0 auto;padding:.7rem var(--pad)}
+.mark{display:flex;align-items:center;gap:.8rem;color:var(--on-ink);text-decoration:none;margin-right:auto;min-width:0}
+.seal{display:grid;place-items:center;flex:none;background:var(--seal);color:var(--paper);border-radius:4px}
+.mark .seal{width:2.6rem;height:2.6rem;font-size:1.9rem;padding-top:.12em}
+.mark .name{font-family:var(--serif);font-size:1.05rem;line-height:1.15}
+.mark .name small{display:block;font-family:var(--sans);font-size:.78rem;color:var(--on-ink-dim);letter-spacing:.01em;margin-top:.1rem}
+.site nav{display:flex;gap:1.6rem}
+.site nav a{color:var(--on-ink);text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:1.5px solid transparent;transition:border-color 200ms var(--ease-out-quart)}
+.site nav a:hover{border-bottom-color:var(--seal-bright)}
+@media (max-width:900px){.site nav{display:none}}
+@media (max-width:520px){.site .btn-sm{display:none}}
+
+/* ---------- hero ---------- */
+.hero{background:var(--ink);color:var(--on-ink);padding-block:clamp(3rem,8vw,6rem) clamp(3rem,7vw,5.5rem);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(2rem,6vw,6rem);align-items:start}
+.hero h1{font-size:clamp(2.6rem,7.4vw,5.6rem);max-width:13ch}
+.hero .lede{margin-top:1.6rem;max-width:40ch;font-size:clamp(1.08rem,1.8vw,1.25rem);color:var(--on-ink-dim)}
+.hero .lede strong{color:var(--on-ink);font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem 2rem;margin-top:clamp(2.5rem,5vw,3.75rem);padding-top:1.4rem;border-top:1px solid var(--line-dark);max-width:52rem}
+.facts dt{font-size:.85rem;font-weight:600;color:var(--on-ink-dim)}
+.facts dd{margin:.2rem 0 0;font-size:1rem;line-height:1.45}
+@media (max-width:700px){.facts{grid-template-columns:1fr}}
+
+/* il momento firma: i due caratteri scritti a pennello, dall'alto in basso */
+.scroll-v{display:flex;flex-direction:column;align-items:center;gap:1.4rem;padding-top:.4rem}
+.scroll-v .brush{writing-mode:vertical-rl;font-size:clamp(8rem,15vw,13.5rem);color:var(--on-ink)}
+.scroll-v .brush span{display:inline-block}
+.scroll-v .seal{width:4.2rem;height:4.6rem;font-size:1.95rem;writing-mode:vertical-rl;line-height:1;padding:.15rem 0 0}
+@media (prefers-reduced-motion:no-preference){
+  .scroll-v .brush span{animation:ink-down 760ms var(--ease-out-quint) both}
+  .scroll-v .brush span+span{animation-delay:240ms}
+  .scroll-v .seal{animation:stamp 320ms var(--ease-out-expo) 900ms both}
+}
+@keyframes ink-down{from{clip-path:inset(0 0 100% 0);filter:blur(3px)}to{clip-path:inset(0 0 0 0);filter:blur(0)}}
+@keyframes ink-right{from{clip-path:inset(0 100% 0 0);filter:blur(3px)}to{clip-path:inset(0 0 0 0);filter:blur(0)}}
+@keyframes stamp{from{opacity:0;transform:scale(1.18) rotate(-4deg)}to{opacity:1;transform:none}}
+@media (max-width:800px){
+  .hero-grid{grid-template-columns:1fr}
+  /* sul telefono il pennello va sopra il titolo, orizzontale: è l'unica immagine della pagina */
+  .hero-grid{gap:1.5rem}
+  .scroll-v{flex-direction:row;align-items:flex-end;justify-content:flex-start;gap:1rem;order:-1;padding-top:0}
+  .scroll-v .brush{writing-mode:horizontal-tb;font-size:clamp(4.6rem,22vw,7rem)}
+  .scroll-v .seal{width:3.4rem;height:3.4rem;font-size:1.45rem;margin-bottom:.5rem;writing-mode:horizontal-tb;padding:.1rem 0 0}
+  @media (prefers-reduced-motion:no-preference){.scroll-v .brush span{animation-name:ink-right}}
+}
+
+/* ---------- sezioni ---------- */
+.sec{padding-block:clamp(4rem,9vw,7rem)}
+.sec h2{font-size:clamp(2.1rem,4.8vw,3.5rem);max-width:18ch}
+.sec .intro{margin-top:1.1rem;max-width:58ch;color:var(--stone);font-size:1.1rem}
+
+/* due strade: duro e morbido, fianco a fianco */
+.ways{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(2.5rem,5vw,3.5rem)}
+.way{padding:clamp(1.75rem,4vw,3.25rem)}
+.way.hard{background:var(--ink);color:var(--on-ink)}
+.way.soft{background:var(--paper-2)}
+.way-head{display:flex;align-items:flex-end;gap:1.1rem;margin-bottom:1.4rem}
+.way-head .brush{font-size:clamp(3.6rem,6vw,5rem);color:var(--seal)}
+.way.hard .way-head .brush{color:var(--seal-bright)}
+.way h3{font-size:clamp(1.7rem,3vw,2.3rem)}
+.way h3 small{display:block;font-family:var(--sans);font-size:.95rem;letter-spacing:0;margin-top:.45rem;color:var(--stone)}
+.way.hard h3 small{color:var(--on-ink-dim)}
+.way p{max-width:44ch}
+.way ul{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.55rem}
+.way li{display:flex;gap:.7rem;align-items:baseline}
+.way li::before{content:"";flex:none;width:.5rem;height:.5rem;background:var(--seal);transform:translateY(-.1rem)}
+.way.hard li::before{background:var(--seal-bright)}
+@media (max-width:820px){.ways{grid-template-columns:1fr}}
+
+.also{margin-top:clamp(2.5rem,5vw,3.5rem);display:grid;grid-template-columns:minmax(0,15rem) 1fr;gap:1rem 3rem}
+.also h3{font-size:1.6rem}
+.also dl{margin:0;display:grid}
+.also dl div{display:grid;grid-template-columns:minmax(0,14rem) 1fr;gap:.3rem 2rem;padding-block:1.1rem;border-top:1px solid var(--line)}
+.also dl div:last-child{border-bottom:1px solid var(--line)}
+.also dt{font-weight:650}
+.also dd{margin:0;color:var(--stone)}
+@media (max-width:820px){.also{grid-template-columns:1fr}.also dl div{grid-template-columns:1fr}}
+
+/* orari + come si comincia */
+.sec.alt{background:var(--paper-2)}
+.sched-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);margin-top:clamp(2.25rem,4vw,3rem);align-items:start}
+@media (max-width:900px){.sched-grid{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+caption{text-align:left;font-size:.92rem;color:var(--stone);padding-bottom:.9rem}
+th,td{text-align:left;padding:1rem .75rem 1rem 0;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:1px solid var(--line)}
+thead th{font-size:.85rem;font-weight:600;color:var(--stone);border-top:0;padding-bottom:.6rem}
+tbody th{font-weight:650;width:42%}
+tbody th small{display:block;font-weight:400;color:var(--stone);font-size:.9rem;margin-top:.15rem}
+@media (max-width:560px){
+  thead{position:absolute;left:-9999px}
+  table,caption,tbody,tr,th,td{display:block}
+  tr{padding-block:1rem;border-top:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:1px solid var(--line)}
+  th,td{border:0!important;padding:0}
+  tbody th{width:auto;margin-bottom:.35rem}
+  td{display:flex;gap:.5rem}
+  td::before{content:attr(data-k);color:var(--stone);min-width:4.5rem;font-size:.92rem}
+}
+
+.start h3{font-size:1.6rem}
+.steps{list-style:none;padding:0;margin:1.25rem 0 0;counter-reset:s;display:grid;gap:1.35rem}
+.steps li{display:grid;grid-template-columns:2.4rem 1fr;gap:.9rem;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border:1.5px solid var(--ink);border-radius:50%;font-weight:650;font-size:.95rem}
+.steps b{display:block;font-weight:650;margin-bottom:.15rem}
+.steps p{color:var(--stone)}
+
+/* modulo: prenota la prova → WhatsApp già scritto */
+.book{margin-top:clamp(3rem,6vw,4.5rem);background:var(--ink);color:var(--on-ink);padding:clamp(1.75rem,4vw,3rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(1.75rem,4vw,4rem);border-radius:4px}
+@media (max-width:860px){.book{grid-template-columns:1fr}}
+.book h3{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+.book .note{margin-top:1rem;color:var(--on-ink-dim);max-width:38ch}
+.book form{display:grid;gap:1.1rem}
+.field{display:grid;gap:.4rem}
+.field label,.field legend{font-size:.92rem;font-weight:600;color:var(--on-ink)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.book select,.book input[type=text],.book input[type=number]{
+  width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);
+  border:1.5px solid var(--paper);border-radius:4px;padding:.8rem .9rem;
+}
+.book select:focus,.book input:focus{outline:2.5px solid var(--seal-bright);outline-offset:2px}
+.choice{display:flex;flex-wrap:wrap;gap:.6rem}
+.choice label{display:flex;align-items:center;gap:.5rem;padding:.7rem .95rem;border:1.5px solid var(--line-dark);border-radius:4px;cursor:pointer;font-weight:500;transition:border-color 180ms var(--ease-out-quart),background-color 180ms var(--ease-out-quart)}
+.choice label:hover{border-color:var(--on-ink-dim)}
+/* il pallino vero resta per tastiera e lettori di schermo; si tocca l'etichetta intera */
+.choice input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.choice label::before{content:"";flex:none;width:1rem;height:1rem;border-radius:50%;border:1.5px solid var(--on-ink-dim);transition:border-width 150ms var(--ease-out-quart),border-color 150ms var(--ease-out-quart)}
+.choice label:has(input:checked){border-color:var(--seal-bright);background:rgba(224,85,60,.12)}
+.choice label:has(input:checked)::before{border:5px solid var(--seal-bright)}
+.choice label:has(input:focus-visible){outline:2.5px solid var(--seal-bright);outline-offset:3px}
+.choice label{position:relative}
+.age{display:none}
+.age.show{display:grid}
+.book .btn-seal{justify-self:start;margin-top:.3rem}
+.book .fine{font-size:.9rem;color:var(--on-ink-dim)}
+.book .fine a{color:var(--on-ink)}
+
+/* la scuola */
+.school{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+@media (max-width:860px){.school{grid-template-columns:minmax(0,1fr)}}
+.school .prose{display:grid;gap:1rem;margin-top:1.4rem;max-width:56ch}
+.school .who{margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--line);display:grid;gap:.35rem;font-size:.98rem}
+.school .who .k{color:var(--stone)}
+.photos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.9rem}
+.ph{
+  display:flex;flex-direction:column;justify-content:flex-end;
+  background:var(--paper-2);border:1.5px dashed #9AA39C;border-radius:4px;
+  padding:1.1rem;color:var(--stone);aspect-ratio:4/5;
+}
+.ph.wide{grid-column:1/-1;aspect-ratio:16/9}
+.ph b{display:block;font-family:var(--serif);font-weight:400;font-size:1.1rem;color:var(--ink);margin-bottom:.25rem}
+.ph small{font-size:.86rem;display:block;max-width:32ch}
+
+/* domande */
+.qa{margin-top:clamp(2rem,4vw,2.75rem);max-width:52rem}
+.qa details{border-top:1px solid var(--line)}
+.qa details:last-child{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;align-items:center;padding:1.2rem 0;font-weight:650;font-size:1.08rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:.6rem;height:.6rem;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-.15rem);transition:transform 260ms var(--ease-out-quart)}
+.qa details[open] summary::after{transform:rotate(225deg)}
+.qa .a{padding:0 0 1.35rem;max-width:62ch;color:var(--stone);display:grid;gap:.7rem}
+
+/* dove */
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start;margin-top:clamp(2rem,4vw,2.75rem)}
+@media (max-width:820px){.where{grid-template-columns:1fr}}
+.where .addr{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2;color:var(--ink);max-width:none}
+.where p{color:var(--stone);max-width:44ch}
+.where .cta-row{margin-top:1.5rem}
+.where dl{margin:0;display:grid}
+.where dl div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding-block:1rem;border-top:1px solid var(--line)}
+.where dl div:last-child{border-bottom:1px solid var(--line)}
+.where dt{font-weight:650}
+.where dd{margin:0}
+.where dd a{color:var(--ink);display:inline-block;padding-block:.3rem}
+
+/* chiusura */
+.close{background:var(--ink);color:var(--on-ink);padding-block:clamp(4rem,9vw,6.5rem);text-align:left}
+.close-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.close .brush{font-size:clamp(5rem,11vw,9rem);color:var(--seal-bright)}
+.close h2{font-size:clamp(2rem,4.4vw,3.3rem);max-width:20ch}
+.close p{margin-top:1rem;color:var(--on-ink-dim);max-width:46ch}
+@media (max-width:640px){.close-grid{grid-template-columns:1fr}.close .brush{font-size:5rem}}
+
+footer{background:var(--ink);color:var(--on-ink-dim);border-top:1px solid var(--line-dark);padding-block:2.5rem 3rem;font-size:.92rem}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2.5rem}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer b{display:block;color:var(--on-ink);font-weight:600;margin-bottom:.35rem}
+footer a{color:var(--on-ink)}
+footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line-dark);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+
+/* barra fissa sul telefono: le due cose che si fanno da qui */
+.dock{display:none}
+@media (max-width:700px){
+  .dock{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:var(--ink);border-top:1px solid var(--line-dark)}
+  .dock .btn{padding:.85rem .5rem;font-size:.97rem}
+  body{padding-bottom:4.6rem}
+}
+
+/* segnaposto da far confermare: si vedono apposta */
+.tbc{background:#D7DBD4;color:var(--ink);border-bottom:1.5px dashed #86908A;padding:0 .2em;border-radius:2px}
+.on-ink .tbc,.hero .tbc,.book .tbc,footer .tbc{background:#2C3430;color:var(--on-ink);border-bottom-color:#7D8781}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsClub",
+  "name":"Accademia delle Discipline Arti Orientali A.S.D.",
+  "alternateName":"Kung Fu Rovereto",
+  "description":"Scuola di arti marziali cinesi a Rovereto: Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale per bambini, ragazzi e adulti.",
+  "url":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/",
+  "telephone":"+39 339 286 7099",
+  "foundingDate":"2012",
+  "taxID":"94039310225",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Via Tommaseo 6",
+    "addressLocality":"Rovereto",
+    "postalCode":"38068",
+    "addressRegion":"TN",
+    "addressCountry":"IT"
+  },
+  "geo":{"@type":"GeoCoordinates","latitude":45.8918,"longitude":11.0389},
+  "areaServed":["Rovereto","Vallagarina","Villa Lagarina","Isera","Volano","Mori"],
+  "sameAs":["https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/"],
+  "sport":["Kung Fu","Taiji Quan","Qi Gong","Sanda","Difesa personale"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<header class="site">
+  <div class="bar">
+    <a class="mark" href="#top" aria-label="Accademia delle Discipline Arti Orientali, torna su">
+      <span class="seal brush" aria-hidden="true" lang="zh-Hans">武</span>
+      <span class="name">Accademia Arti Orientali<small>Kung Fu e Taiji a Rovereto</small></span>
+    </a>
+    <nav aria-label="Sezioni">
+      <a href="#corsi">Corsi</a>
+      <a href="#orari">Orari</a>
+      <a href="#scuola">La scuola</a>
+      <a href="#dove">Dove</a>
+    </nav>
+    <a class="btn btn-seal btn-sm" href="#prova">Prenota una prova</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-ink" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Kung Fu Shaolin e Taiji Quan a Rovereto</h1>
+      <p class="lede">Dal 2012 insegniamo le arti marziali cinesi a bambini, ragazzi e adulti:
+        la forza del Kung Fu, la calma del Taiji. <strong>Si comincia da zero, con una lezione di prova.</strong></p>
+      <div class="cta-row">
+        <a class="btn btn-seal" href="#prova">Prenota una prova</a>
+        <a class="btn btn-line" href="tel:+393392867099">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Chiama ora</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Dove</dt><dd>Palestra delle scuole medie Paolo Orsi, via Tommaseo</dd></div>
+        <div><dt>Quando</dt><dd><span class="tbc">[giorni e orari da confermare]</span></dd></div>
+        <div><dt>Per chi</dt><dd>Bambini dai <span class="tbc">[6]</span> anni, ragazzi e adulti di ogni età</dd></div>
+      </dl>
+    </div>
+    <div class="scroll-v" aria-hidden="true">
+      <p class="brush" lang="zh-Hans"><span>功</span><span>夫</span></p>
+      <span class="seal brush" lang="zh-Hans">少林</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="corsi" aria-labelledby="corsi-t">
+  <div class="wrap">
+    <h2 id="corsi-t">Due strade, la stessa scuola</h2>
+    <p class="intro">Il Kung Fu è la parte che si muove veloce, il Taiji quella che rallenta.
+      Nella tradizione cinese sono due facce della stessa arte: si può sceglierne una, o praticarle tutte e due.</p>
+
+    <div class="ways">
+      <article class="way hard on-ink">
+        <div class="way-head">
+          <span class="brush" aria-hidden="true" lang="zh-Hans">刚</span>
+          <h3>Kung Fu Shaolin<small>energia, tecnica, disciplina</small></h3>
+        </div>
+        <p>Lo stile nato nel tempio Shaolin: posizioni, pugni, calci, cadute e le sequenze codificate
+          che si chiamano forme. Si allenano forza, elasticità e fiato, ma anche concentrazione e rispetto
+          per chi si allena con te.</p>
+        <ul>
+          <li>Corsi separati per bambini, ragazzi e adulti</li>
+          <li>Non serve essere allenati: si parte dalle basi</li>
+          <li>Per chi vuole, anche il combattimento sportivo (Sanda)</li>
+        </ul>
+      </article>
+      <article class="way soft">
+        <div class="way-head">
+          <span class="brush" aria-hidden="true" lang="zh-Hans">柔</span>
+          <h3>Taiji Quan<small>equilibrio, respiro, calma</small></h3>
+        </div>
+        <p>Movimenti lenti e continui, fatti insieme al respiro. Migliora equilibrio, postura
+          e mobilità delle articolazioni, e scioglie la tensione della giornata. È un'arte marziale
+          anche questa: solo, a un'altra velocità.</p>
+        <ul>
+          <li>Adatto a ogni età, anche a chi non ha mai fatto sport</li>
+          <li>Nessuno sforzo violento, nessun contatto</li>
+          <li>Insieme al Qi Gong, la ginnastica del respiro</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="also">
+      <h3>Altre discipline</h3>
+      <dl>
+        <div><dt>Qi Gong e meditazione</dt><dd>Esercizi di respiro e di movimento lento per ritrovare energia e concentrazione. <span class="tbc">[da confermare: corso a parte o dentro il Taiji?]</span></dd></div>
+        <div><dt>Difesa personale</dt><dd>Corsi base per imparare a sottrarsi a una presa e a gestire la paura, pensati anche per le donne. <span class="tbc">[da confermare: attivo quest'anno?]</span></dd></div>
+        <div><dt>Seminari</dt><dd>Più volte all'anno la scuola invita maestri da fuori per giornate di approfondimento su stili diversi. <span class="tbc">[da confermare: prossimi appuntamenti]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="orari" aria-labelledby="orari-t">
+  <div class="wrap">
+    <h2 id="orari-t">Orari della stagione 2026/27</h2>
+    <p class="intro">Le lezioni seguono l'anno scolastico, <span class="tbc">[da settembre a giugno]</span>.
+      Si può cominciare anche a stagione avviata: basta scriverci.</p>
+
+    <div class="sched-grid">
+      <table>
+        <caption>Corsi nella palestra delle scuole Orsi, via Tommaseo</caption>
+        <thead><tr><th scope="col">Corso</th><th scope="col">Giorni</th><th scope="col">Orario</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Kung Fu bambini<small><span class="tbc">[6-12 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+          <tr><th scope="row">Kung Fu ragazzi e adulti<small><span class="tbc">[dai 13 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+          <tr><th scope="row">Taiji Quan e Qi Gong<small>adulti, ogni età</small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+          <tr><th scope="row">Difesa personale<small><span class="tbc">[dai 17 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="start">
+        <h3>Come si comincia</h3>
+        <ol class="steps">
+          <li><div><b>Ci scrivi</b><p>Su WhatsApp, col modulo qui sotto: ti rispondiamo con il giorno giusto per te.</p></div></li>
+          <li><div><b>Vieni a provare</b><p>Tuta comoda e un po' d'acqua. <span class="tbc">[da confermare: scarpe o piedi nudi? la prova è gratuita?]</span></p></div></li>
+          <li><div><b>Se ti piace, ti iscrivi</b><p>Tessera dell'associazione e certificato medico per attività sportiva non agonistica, che fa il medico di base o un centro di medicina sportiva.</p></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="book" id="prova">
+      <div>
+        <h3>Prenota la lezione di prova</h3>
+        <p class="note">Tre scelte e il nome: si apre WhatsApp col messaggio già scritto. Lo mandi tu, ti rispondiamo noi.</p>
+      </div>
+      <form id="prova-form" novalidate>
+        <div class="field">
+          <label for="corso">Quale corso</label>
+          <select id="corso" name="corso">
+            <option>Kung Fu Shaolin</option>
+            <option>Taiji Quan e Qi Gong</option>
+            <option>Difesa personale</option>
+            <option>Non lo so ancora, consigliatemi voi</option>
+          </select>
+        </div>
+        <fieldset class="field">
+          <legend>Per chi</legend>
+          <div class="choice">
+            <label><input type="radio" name="chi" value="me" checked> Per me</label>
+            <label><input type="radio" name="chi" value="figlio"> Per mio figlio o mia figlia</label>
+          </div>
+        </fieldset>
+        <div class="field age" id="age-field">
+          <label for="eta">Quanti anni ha</label>
+          <input id="eta" name="eta" type="number" inputmode="numeric" min="3" max="18" placeholder="Per esempio 8">
+        </div>
+        <div class="field">
+          <label for="nome">Il tuo nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="given-name" placeholder="Nome">
+        </div>
+        <button class="btn btn-seal" type="submit">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+          Invia su WhatsApp</button>
+        <p class="fine">Preferisci parlare? <a href="tel:+393392867099">Chiamaci</a>: 339 286 7099.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="scuola" aria-labelledby="scuola-t">
+  <div class="wrap school">
+    <div>
+      <h2 id="scuola-t">Una scuola di Rovereto, dal 2012</h2>
+      <div class="prose">
+        <p>L'Accademia delle Discipline Arti Orientali è un'associazione sportiva dilettantistica.
+          È nata per far conoscere le arti marziali cinesi per intero: le forme e il combattimento,
+          ma anche il respiro, la postura, la calma che resta addosso fuori dalla palestra.</p>
+        <p>Ci si allena in gruppo, ognuno col suo passo. Chi arriva da zero lavora accanto a chi pratica
+          da anni, e impara anche da loro.</p>
+        <p><span class="tbc">[Da confermare: chi insegna, da quanti anni pratica, con quale maestro o scuola si è formato. È la parte che un genitore legge per prima.]</span></p>
+      </div>
+      <div class="who">
+        <div><span class="k">Presidente</span> Emanuele Losapio</div>
+        <div><span class="k">Insegnanti</span> <span class="tbc">[nomi e qualifiche]</span></div>
+      </div>
+    </div>
+    <div class="photos">
+      <div class="ph wide"><b>Foto: una lezione in palestra</b><small>Il gruppo che si allena, anche di spalle. È la foto che fa capire tutto.</small></div>
+      <div class="ph"><b>Foto: l'insegnante</b><small>Durante una forma o mentre corregge un allievo.</small></div>
+      <div class="ph"><b>Foto: i bambini</b><small>Solo con il consenso dei genitori, anche da lontano.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="domande" aria-labelledby="domande-t">
+  <div class="wrap">
+    <h2 id="domande-t">Le domande di chi comincia</h2>
+    <div class="qa">
+      <details>
+        <summary>Non ho mai fatto arti marziali: posso iniziare?</summary>
+        <div class="a"><p>Sì, ed è il caso più comune. Nei corsi si parte dalle basi e ognuno va al suo ritmo: non serve
+          essere allenati, né flessibili, né giovani.</p></div>
+      </details>
+      <details>
+        <summary>Da che età possono cominciare i bambini?</summary>
+        <div class="a"><p>Dai <span class="tbc">[6]</span> anni. Nei corsi per bambini si impara prima di tutto a controllare il corpo, ad aspettare il proprio turno
+          e a rispettare il compagno: il Kung Fu aiuta molto anche i bambini più timidi o più vivaci.</p></div>
+      </details>
+      <details>
+        <summary>Il Kung Fu è pericoloso?</summary>
+        <div class="a"><p>No. Si lavora con controllo, a coppie e con gradualità. Il combattimento vero e proprio è una scelta di chi è
+          già esperto e si fa con le protezioni. <span class="tbc">[da confermare con l'insegnante]</span></p></div>
+      </details>
+      <details>
+        <summary>Serve il certificato medico?</summary>
+        <div class="a"><p>Per iscriversi sì: quello per attività sportiva non agonistica, come per qualsiasi associazione sportiva.
+          Per la lezione di prova <span class="tbc">[da confermare]</span>.</p></div>
+      </details>
+      <details>
+        <summary>Quanto costa?</summary>
+        <div class="a"><p><span class="tbc">[Da confermare: tessera associativa annuale + quota mensile o annuale, eventuali sconti per fratelli o per chi fa due corsi.]</span></p>
+          <p>Scrivici e ti mandiamo il dettaglio per il corso che ti interessa.</p></div>
+      </details>
+      <details>
+        <summary>Il Taiji va bene anche se ho qualche acciacco?</summary>
+        <div class="a"><p>Il Taiji è tra le attività più dolci che ci siano, e molti cominciano proprio per schiena, equilibrio o articolazioni.
+          Se hai un problema specifico parlane con il tuo medico e diccelo alla prima lezione: adattiamo gli esercizi.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="dove" aria-labelledby="dove-t">
+  <div class="wrap">
+    <h2 id="dove-t">Dove ci alleniamo</h2>
+    <div class="where">
+      <div>
+        <p class="addr">Palestra delle scuole medie Paolo Orsi<br>Via Tommaseo 6, Rovereto</p>
+        <p style="margin-top:1rem"><span class="tbc">[Da confermare: ingresso della palestra e dove si parcheggia.]</span></p>
+        <div class="cta-row">
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Scuola+media+Paolo+Orsi+Via+Tommaseo+Rovereto" target="_blank" rel="noopener">Apri la mappa</a>
+        </div>
+      </div>
+      <dl>
+        <div><dt>Telefono</dt><dd><a href="tel:+393392867099">339 286 7099</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/393392867099">339 286 7099</a></dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Kung Fu Rovereto</a></dd></div>
+        <div><dt>Email</dt><dd><span class="tbc">[da confermare]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="close on-ink" aria-labelledby="close-t">
+  <div class="wrap close-grid">
+    <span class="brush" aria-hidden="true" lang="zh-Hans">太极</span>
+    <div>
+      <h2 id="close-t">La prima lezione si prenota con un messaggio</h2>
+      <p>Dicci che corso ti incuriosisce e per chi è. Il resto lo vediamo in palestra.</p>
+      <div class="cta-row">
+        <a class="btn btn-seal" href="#prova">Prenota una prova</a>
+        <a class="btn btn-line" href="tel:+393392867099">Chiama ora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><b>Accademia delle Discipline Arti Orientali A.S.D.</b>Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale a Rovereto dal 2012.</div>
+      <div><b>Corsi</b>Palestra scuole medie Paolo Orsi<br>Via Tommaseo 6, 38068 Rovereto (TN)</div>
+      <div><b>Contatti</b><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a><br><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+    <div class="legal">
+      <span>Sede legale: Viale Trento 33, 38068 Rovereto (TN)</span>
+      <span>C.F. 94039310225</span>
+      <span class="tbc">[Privacy policy da collegare]</span>
+    </div>
+  </div>
+</footer>
+
+<div class="dock on-ink" aria-label="Contatti rapidi">
+  <a class="btn btn-line" href="tel:+393392867099">Chiama ora</a>
+  <a class="btn btn-seal" href="#prova">Prenota una prova</a>
+</div>
+
+<script>
+/* Modulo prova → WhatsApp col messaggio già scritto. Nessun server, nessun dato salvato. */
+(function () {
+  var form = document.getElementById("prova-form");
+  if (!form) return;
+  var ageField = document.getElementById("age-field");
+  var radios = form.querySelectorAll('input[name="chi"]');
+  function syncAge() {
+    var figlio = form.querySelector('input[name="chi"]:checked').value === "figlio";
+    ageField.classList.toggle("show", figlio);
+  }
+  radios.forEach(function (r) { r.addEventListener("change", syncAge); });
+  syncAge();
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var corso = form.corso.value;
+    var nome = form.nome.value.trim();
+    var figlio = form.querySelector('input[name="chi"]:checked').value === "figlio";
+    var eta = form.eta.value.trim();
+    var msg = "Buongiorno" + (nome ? ", sono " + nome : "") + ". ";
+    if (corso.indexOf("Non lo so") === 0) {
+      msg += figlio
+        ? "Vorrei far provare una lezione a mio figlio/mia figlia" + (eta ? " di " + eta + " anni" : "") + ", ma non so quale corso sia il più adatto. Mi consigliate?"
+        : "Vorrei provare una lezione, ma non so ancora quale corso fa per me. Mi consigliate?";
+    } else {
+      msg += figlio
+        ? "Vorrei far provare una lezione di " + corso + " a mio figlio/mia figlia" + (eta ? " di " + eta + " anni" : "") + "."
+        : "Vorrei provare una lezione di " + corso + ".";
+      msg += " Quando possiamo venire?";
+    }
+    window.open("https://wa.me/393392867099?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>

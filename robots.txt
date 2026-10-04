@@ -1,0 +1,5 @@
+# PROTOTIPO: chiuso ai motori finche' non c'e' il dominio vero e il si' dell'Accademia.
+# Al lancio: sostituire con "Allow: /" e la riga Sitemap qui sotto.
+User-agent: *
+Disallow: /
+# Sitemap: https://www.kungfurovereto.it/sitemap.xml

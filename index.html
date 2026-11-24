@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kung Fu Shaolin e Taiji Quan a Rovereto — Accademia delle Discipline Arti Orientali</title>
-<meta name="description" content="Scuola di arti marziali cinesi a Rovereto dal 2012: Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale per bambini, ragazzi e adulti. Orari, età e lezione di prova su WhatsApp.">
+<meta name="description" content="Kung Fu Shaolin, Taiji e Qi Gong a Rovereto, in Via Savioli 5: martedì e giovedì sera col Maestro Simone Marini, arti marziali da combattimento mercoledì e venerdì. Prima lezione gratuita.">
 <!-- PROTOTIPO: noindex finché non c'è il dominio vero e il sì dell'Accademia. Al lancio si toglie
      questa riga e si riapre robots.txt. -->
 <meta name="robots" content="noindex">
@@ -12,12 +12,12 @@
      Se se ne sceglie un altro va cambiato qui, in og:url, nel JSON-LD, in sitemap.xml e robots.txt. -->
 <link rel="canonical" href="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/">
 <meta name="theme-color" content="#121614">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='6' fill='%23B8321F'/><text x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23ECEEEA' text-anchor='middle'>AO</text></svg>">
+<link rel="icon" type="image/webp" href="assets/img/logo-adao-128.webp">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Accademia delle Discipline Arti Orientali">
 <meta property="og:title" content="Kung Fu Shaolin e Taiji Quan a Rovereto">
-<meta property="og:description" content="Arti marziali cinesi dal 2012, per bambini, ragazzi e adulti. Si comincia da zero, con una lezione di prova.">
+<meta property="og:description" content="Arti marziali cinesi a Rovereto dal 2012. Allena il corpo, edifica lo spirito: la prima lezione è gratuita.">
 <meta property="og:url" content="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/">
 <!-- og:image: si genera con `python og.py` (assets/og.jpg, fuori dal repo come tutti i jpg) -->
 <meta property="og:image" content="https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/assets/og.jpg">
@@ -302,6 +302,47 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   body{padding-bottom:4.6rem}
 }
 
+/* logo vero dell'Accademia (dal PDF mandato da Emanuele Losapio il 23/11/2026) */
+.mark .logo{width:2.9rem;height:2.9rem;flex:none;border-radius:50%;display:block}
+
+/* le due tavole dei loro post Facebook (agosto 2026), senza il fondo bianco */
+.way-fig{margin:0 0 1.5rem;aspect-ratio:740/515}
+.way-fig img{display:block;width:100%;height:100%;object-fit:contain}
+@media (prefers-reduced-motion:no-preference){
+  .way-fig img{animation:ink-in 900ms var(--ease-out-quint) both}
+}
+@keyframes ink-in{from{opacity:0;filter:blur(4px);transform:scale(.985)}to{opacity:1;filter:blur(0);transform:none}}
+.way .when{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line);font-weight:650}
+.way.hard .when{border-top-color:var(--line-dark)}
+.way .when span{display:block;font-weight:400;font-size:.95rem;color:var(--stone)}
+.way.hard .when span{color:var(--on-ink-dim)}
+.motto{margin-top:clamp(2rem,4vw,2.75rem);font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;text-align:center;color:var(--ink)}
+.motto small{display:block;font-family:var(--sans);font-size:.9rem;color:var(--stone);margin-top:.5rem}
+
+/* insegnanti */
+.teachers{display:grid;gap:1.25rem;margin-top:1.75rem}
+.teacher{padding-top:1.1rem;border-top:1px solid var(--line)}
+.teacher h3{font-size:1.45rem}
+.teacher .role{display:block;font-size:.92rem;color:var(--stone);margin-top:.25rem}
+.teacher p{margin-top:.6rem;color:var(--stone);max-width:56ch}
+
+/* 5x1000 */
+.dona{background:var(--seal);color:#fff;padding-block:clamp(3rem,7vw,5rem)}
+.dona-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(1.75rem,5vw,4rem);align-items:center}
+@media (max-width:820px){.dona-grid{grid-template-columns:1fr}}
+.dona h2{font-size:clamp(2rem,4.6vw,3.3rem);max-width:16ch}
+.dona p{margin-top:1rem;max-width:48ch;color:#FBE9E5}
+.cf{background:var(--ink);color:var(--on-ink);border-radius:4px;padding:1.5rem 1.6rem}
+.cf .k{font-size:.88rem;color:var(--on-ink-dim)}
+.cf .num{display:block;font-family:var(--serif);font-size:clamp(2rem,5vw,2.7rem);letter-spacing:.04em;margin:.3rem 0 1rem;font-variant-numeric:tabular-nums}
+.cf small{display:block;margin-top:1rem;color:var(--on-ink-dim);font-size:.88rem;line-height:1.45}
+
+/* affiliazioni nel piede */
+.affil{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line-dark)}
+.affil img{display:block;height:3.6rem;width:auto;background:#fff;border-radius:4px;padding:.4rem .6rem}
+.affil img.round{border-radius:50%;padding:0;width:3.6rem;background:none}
+.affil span{max-width:34ch}
+
 /* segnaposto da far confermare: si vedono apposta */
 .tbc{background:#D7DBD4;color:var(--ink);border-bottom:1.5px dashed #86908A;padding:0 .2em;border-radius:2px}
 .on-ink .tbc,.hero .tbc,.book .tbc,footer .tbc{background:#2C3430;color:var(--on-ink);border-bottom-color:#7D8781}
@@ -313,23 +354,25 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   "@type":"SportsClub",
   "name":"Accademia delle Discipline Arti Orientali A.S.D.",
   "alternateName":"Kung Fu Rovereto",
-  "description":"Scuola di arti marziali cinesi a Rovereto: Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale per bambini, ragazzi e adulti.",
+  "description":"Associazione sportiva dilettantistica di Rovereto: Kung Fu Shaolin, Taiji e Qi Gong col Maestro Simone Marini, arti marziali da combattimento con Pasquale Pentassuglia.",
   "url":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/",
+  "logo":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/assets/img/logo-adao-320.webp",
   "telephone":"+39 339 286 7099",
+  "email":"adaorovereto@gmail.com",
   "foundingDate":"2012",
   "taxID":"94039310225",
   "address":{
     "@type":"PostalAddress",
-    "streetAddress":"Via Tommaseo 6",
+    "streetAddress":"Via Savioli 5",
     "addressLocality":"Rovereto",
     "postalCode":"38068",
     "addressRegion":"TN",
     "addressCountry":"IT"
   },
-  "geo":{"@type":"GeoCoordinates","latitude":45.8918,"longitude":11.0389},
   "areaServed":["Rovereto","Vallagarina","Villa Lagarina","Isera","Volano","Mori"],
+  "memberOf":{"@type":"Organization","name":"ASI - Associazioni Sportive Sociali Italiane"},
   "sameAs":["https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/"],
-  "sport":["Kung Fu","Taiji Quan","Qi Gong","Sanda","Difesa personale"]
+  "sport":["Kung Fu Shaolin","Taiji Quan","Qi Gong","Arti marziali da combattimento"]
 }
 </script>
 </head>
@@ -339,7 +382,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 <header class="site">
   <div class="bar">
     <a class="mark" href="#top" aria-label="Accademia delle Discipline Arti Orientali, torna su">
-      <span class="seal brush" aria-hidden="true" lang="zh-Hans">武</span>
+      <img class="logo" src="assets/img/logo-adao-128.webp" width="128" height="128" alt="">
       <span class="name">Accademia Arti Orientali<small>Kung Fu e Taiji a Rovereto</small></span>
     </a>
     <nav aria-label="Sezioni">
@@ -358,8 +401,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   <div class="wrap hero-grid">
     <div>
       <h1>Kung Fu Shaolin e Taiji Quan a Rovereto</h1>
-      <p class="lede">Dal 2012 insegniamo le arti marziali cinesi a bambini, ragazzi e adulti:
-        la forza del Kung Fu, la calma del Taiji. <strong>Si comincia da zero, con una lezione di prova.</strong></p>
+      <p class="lede">Dal 2012 portiamo a Rovereto le arti marziali cinesi: la forza del Kung Fu Shaolin,
+        la calma del Taiji. Allena il corpo, edifica lo spirito. <strong>La prima lezione è gratuita.</strong></p>
       <div class="cta-row">
         <a class="btn btn-seal" href="#prova">Prenota una prova</a>
         <a class="btn btn-line" href="tel:+393392867099">
@@ -367,9 +410,9 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
           Chiama ora</a>
       </div>
       <dl class="facts">
-        <div><dt>Dove</dt><dd>Palestra delle scuole medie Paolo Orsi, via Tommaseo</dd></div>
-        <div><dt>Quando</dt><dd><span class="tbc">[giorni e orari da confermare]</span></dd></div>
-        <div><dt>Per chi</dt><dd>Bambini dai <span class="tbc">[6]</span> anni, ragazzi e adulti di ogni età</dd></div>
+        <div><dt>Dove</dt><dd>Via Savioli 5, Rovereto</dd></div>
+        <div><dt>Quando</dt><dd>Martedì e giovedì dalle 19:15, mercoledì e venerdì il combattimento</dd></div>
+        <div><dt>Per chi</dt><dd>Taiji per tutte le età, Kung Fu Shaolin dai 14 anni</dd></div>
       </dl>
     </div>
     <div class="scroll-v" aria-hidden="true">
@@ -387,43 +430,47 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 
     <div class="ways">
       <article class="way hard on-ink">
+        <figure class="way-fig"><img src="assets/img/shaolin.webp" srcset="assets/img/shaolin-370.webp 370w, assets/img/shaolin.webp 740w" sizes="(max-width:820px) 92vw, 40vw" width="740" height="515" alt="Disegno a china di un'allieva di Kung Fu Shaolin in posizione bassa, col braccio teso" loading="lazy" decoding="async"></figure>
         <div class="way-head">
           <span class="brush" aria-hidden="true" lang="zh-Hans">刚</span>
-          <h3>Kung Fu Shaolin<small>energia, tecnica, disciplina</small></h3>
+          <h3>Kung Fu Shaolin<small>Guardiani del Tempio · corso adulti</small></h3>
         </div>
-        <p>Lo stile nato nel tempio Shaolin: posizioni, pugni, calci, cadute e le sequenze codificate
-          che si chiamano forme. Si allenano forza, elasticità e fiato, ma anche concentrazione e rispetto
-          per chi si allena con te.</p>
+        <p>La forma del guerriero, la calma del monaco. Tecnica tradizionale, condizionamento funzionale,
+          disciplina interiore: non è fitness, è un metodo.</p>
         <ul>
-          <li>Corsi separati per bambini, ragazzi e adulti</li>
-          <li>Non serve essere allenati: si parte dalle basi</li>
-          <li>Per chi vuole, anche il combattimento sportivo (Sanda)</li>
+          <li>Dai 14 anni, anche se parti da zero</li>
+          <li>Forme, esercizi a coppie e le armi tradizionali, a partire dal bastone</li>
+          <li>Insegnamento tradizionale, nessuna coreografia</li>
         </ul>
+        <p class="when">Martedì e giovedì, 20:15 – 21:45<span>Maestro Simone Marini · prova gratuita su prenotazione</span></p>
       </article>
       <article class="way soft">
+        <figure class="way-fig"><img src="assets/img/taiji.webp" srcset="assets/img/taiji-370.webp 370w, assets/img/taiji.webp 740w" sizes="(max-width:820px) 92vw, 40vw" width="740" height="515" alt="Disegno a china di un maestro di Taiji in posizione, dentro un cerchio di pennellate" loading="lazy" decoding="async"></figure>
         <div class="way-head">
           <span class="brush" aria-hidden="true" lang="zh-Hans">柔</span>
-          <h3>Taiji Quan<small>equilibrio, respiro, calma</small></h3>
+          <h3>Taiji Shaolin e Qi Gong<small>Respirando tra Cielo e Terra · tutte le età</small></h3>
         </div>
-        <p>Movimenti lenti e continui, fatti insieme al respiro. Migliora equilibrio, postura
-          e mobilità delle articolazioni, e scioglie la tensione della giornata. È un'arte marziale
-          anche questa: solo, a un'altra velocità.</p>
+        <p>Non è ginnastica, è un ritorno. Impari a muoverti con il respiro, non contro di esso:
+          postura, equilibrio, quiete mentale. Il Qi Gong, la ginnastica del respiro, fa parte della lezione.</p>
         <ul>
           <li>Adatto a ogni età, anche a chi non ha mai fatto sport</li>
-          <li>Nessuno sforzo violento, nessun contatto</li>
-          <li>Insieme al Qi Gong, la ginnastica del respiro</li>
+          <li>Movimenti lenti, nessun agonismo</li>
+          <li>Taiji e Qi Gong nella tradizione Shaolin</li>
         </ul>
+        <p class="when">Martedì e giovedì, 19:15 – 20:15<span>Maestro Simone Marini · prima lezione gratuita</span></p>
       </article>
     </div>
 
     <div class="also">
-      <h3>Altre discipline</h3>
+      <h3>E poi</h3>
       <dl>
-        <div><dt>Qi Gong e meditazione</dt><dd>Esercizi di respiro e di movimento lento per ritrovare energia e concentrazione. <span class="tbc">[da confermare: corso a parte o dentro il Taiji?]</span></dd></div>
-        <div><dt>Difesa personale</dt><dd>Corsi base per imparare a sottrarsi a una presa e a gestire la paura, pensati anche per le donne. <span class="tbc">[da confermare: attivo quest'anno?]</span></dd></div>
-        <div><dt>Seminari</dt><dd>Più volte all'anno la scuola invita maestri da fuori per giornate di approfondimento su stili diversi. <span class="tbc">[da confermare: prossimi appuntamenti]</span></dd></div>
+        <div><dt>Arti marziali da combattimento</dt><dd>Mercoledì e venerdì, con l'istruttore Pasquale Pentassuglia. <span class="tbc">[da confermare: orario, età e discipline del corso]</span></dd></div>
+        <div><dt>Seminari e campo estivo</dt><dd>Durante l'anno, seminari di mezza giornata su un tema solo: acrobatica, potenza interna, combattimento libero. A luglio il campo estivo. <span class="tbc">[da confermare: date della stagione 2026/27]</span></dd></div>
+        <div><dt>Corso bambini</dt><dd><span class="tbc">[da confermare: c'è quest'anno un corso per i più piccoli? Se no, questa riga si toglie]</span></dd></div>
       </dl>
     </div>
+
+    <p class="motto">Allena il corpo, edifica lo spirito.<small>Il motto della scuola</small></p>
   </div>
 </section>
 
@@ -435,13 +482,12 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 
     <div class="sched-grid">
       <table>
-        <caption>Corsi nella palestra delle scuole Orsi, via Tommaseo</caption>
+        <caption>Corsi in Via Savioli 5, Rovereto</caption>
         <thead><tr><th scope="col">Corso</th><th scope="col">Giorni</th><th scope="col">Orario</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Kung Fu bambini<small><span class="tbc">[6-12 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
-          <tr><th scope="row">Kung Fu ragazzi e adulti<small><span class="tbc">[dai 13 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
-          <tr><th scope="row">Taiji Quan e Qi Gong<small>adulti, ogni età</small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
-          <tr><th scope="row">Difesa personale<small><span class="tbc">[dai 17 anni]</span></small></th><td data-k="Giorni"><span class="tbc">[giorni]</span></td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+          <tr><th scope="row">Taiji Shaolin e Qi Gong<small>tutte le età · M° Simone Marini</small></th><td data-k="Giorni">Martedì e giovedì</td><td data-k="Orario">19:15 – 20:15</td></tr>
+          <tr><th scope="row">Kung Fu Shaolin<small>adulti, dai 14 anni · M° Simone Marini</small></th><td data-k="Giorni">Martedì e giovedì</td><td data-k="Orario">20:15 – 21:45</td></tr>
+          <tr><th scope="row">Arti marziali da combattimento<small>Pasquale Pentassuglia</small></th><td data-k="Giorni">Mercoledì e venerdì</td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
         </tbody>
       </table>
 
@@ -449,7 +495,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         <h3>Come si comincia</h3>
         <ol class="steps">
           <li><div><b>Ci scrivi</b><p>Su WhatsApp, col modulo qui sotto: ti rispondiamo con il giorno giusto per te.</p></div></li>
-          <li><div><b>Vieni a provare</b><p>Tuta comoda e un po' d'acqua. <span class="tbc">[da confermare: scarpe o piedi nudi? la prova è gratuita?]</span></p></div></li>
+          <li><div><b>Vieni a provare</b><p>La prima lezione è gratuita. Basta una tuta comoda e un po' d'acqua. <span class="tbc">[da confermare: scarpe o piedi nudi?]</span></p></div></li>
           <li><div><b>Se ti piace, ti iscrivi</b><p>Tessera dell'associazione e certificato medico per attività sportiva non agonistica, che fa il medico di base o un centro di medicina sportiva.</p></div></li>
         </ol>
       </div>
@@ -464,9 +510,9 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         <div class="field">
           <label for="corso">Quale corso</label>
           <select id="corso" name="corso">
+            <option>Taiji Shaolin e Qi Gong</option>
             <option>Kung Fu Shaolin</option>
-            <option>Taiji Quan e Qi Gong</option>
-            <option>Difesa personale</option>
+            <option>Arti marziali da combattimento</option>
             <option>Non lo so ancora, consigliatemi voi</option>
           </select>
         </div>
@@ -479,7 +525,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         </fieldset>
         <div class="field age" id="age-field">
           <label for="eta">Quanti anni ha</label>
-          <input id="eta" name="eta" type="number" inputmode="numeric" min="3" max="18" placeholder="Per esempio 8">
+          <input id="eta" name="eta" type="number" inputmode="numeric" min="3" max="18" placeholder="Per esempio 15">
         </div>
         <div class="field">
           <label for="nome">Il tuo nome</label>
@@ -499,22 +545,36 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
     <div>
       <h2 id="scuola-t">Una scuola di Rovereto, dal 2012</h2>
       <div class="prose">
-        <p>L'Accademia delle Discipline Arti Orientali è un'associazione sportiva dilettantistica.
-          È nata per far conoscere le arti marziali cinesi per intero: le forme e il combattimento,
-          ma anche il respiro, la postura, la calma che resta addosso fuori dalla palestra.</p>
-        <p>Ci si allena in gruppo, ognuno col suo passo. Chi arriva da zero lavora accanto a chi pratica
-          da anni, e impara anche da loro.</p>
-        <p><span class="tbc">[Da confermare: chi insegna, da quanti anni pratica, con quale maestro o scuola si è formato. È la parte che un genitore legge per prima.]</span></p>
+        <p>L'Accademia delle Discipline Arti Orientali è un'associazione sportiva dilettantistica nata nel 2012
+          per le arti marziali, con un obiettivo semplice: formare la struttura fisica della persona,
+          per stare meglio e migliorarsi, da giovani come da adulti.</p>
+        <p>Oggi conta 40 tesserati e tre corsi attivi. È affiliata ad ASI, ente di promozione sportiva
+          riconosciuto dal CONI.</p>
+        <p>Negli ultimi anni porta avanti un progetto per i bambini senza famiglia o in condizioni difficili:
+          il corso non lo pagano, e la divisa gliela regala l'Accademia.</p>
+      </div>
+      <div class="teachers">
+        <div class="teacher">
+          <h3>Simone Marini</h3>
+          <span class="role">Maestro (Shifu) di Kung Fu Shaolin, Taiji e Qi Gong · scuola Wu Tao Life</span>
+          <p>Pratica Shaolin dal 1999. Nel 2001 è andato ad allenarsi in Cina nella palestra del monaco Shi De Chen,
+            e negli anni ha studiato con altri maestri della tradizione Shaolin, allargandosi a Taiji, Sanda e Wing Chun.
+            La sua scuola fa parte della Shaolin Europe Association.</p>
+        </div>
+        <div class="teacher">
+          <h3>Pasquale Pentassuglia</h3>
+          <span class="role">Istruttore di arti marziali da combattimento</span>
+          <p><span class="tbc">[da confermare: discipline, anni di pratica, qualifiche]</span></p>
+        </div>
       </div>
       <div class="who">
         <div><span class="k">Presidente</span> Emanuele Losapio</div>
-        <div><span class="k">Insegnanti</span> <span class="tbc">[nomi e qualifiche]</span></div>
       </div>
     </div>
     <div class="photos">
       <div class="ph wide"><b>Foto: una lezione in palestra</b><small>Il gruppo che si allena, anche di spalle. È la foto che fa capire tutto.</small></div>
-      <div class="ph"><b>Foto: l'insegnante</b><small>Durante una forma o mentre corregge un allievo.</small></div>
-      <div class="ph"><b>Foto: i bambini</b><small>Solo con il consenso dei genitori, anche da lontano.</small></div>
+      <div class="ph"><b>Foto: il Maestro Marini</b><small>Durante una forma o mentre corregge un allievo.</small></div>
+      <div class="ph"><b>Foto: Pasquale Pentassuglia</b><small>Al corso di combattimento del mercoledì o del venerdì.</small></div>
     </div>
   </div>
 </section>
@@ -529,9 +589,9 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
           essere allenati, né flessibili, né giovani.</p></div>
       </details>
       <details>
-        <summary>Da che età possono cominciare i bambini?</summary>
-        <div class="a"><p>Dai <span class="tbc">[6]</span> anni. Nei corsi per bambini si impara prima di tutto a controllare il corpo, ad aspettare il proprio turno
-          e a rispettare il compagno: il Kung Fu aiuta molto anche i bambini più timidi o più vivaci.</p></div>
+        <summary>Da che età si può cominciare?</summary>
+        <div class="a"><p>Il Taiji e il Qi Gong sono per tutte le età. Il corso di Kung Fu Shaolin è per adulti, e si entra dai 14 anni.
+          <span class="tbc">[da confermare: corso per i bambini più piccoli]</span></p></div>
       </details>
       <details>
         <summary>Il Kung Fu è pericoloso?</summary>
@@ -541,11 +601,11 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
       <details>
         <summary>Serve il certificato medico?</summary>
         <div class="a"><p>Per iscriversi sì: quello per attività sportiva non agonistica, come per qualsiasi associazione sportiva.
-          Per la lezione di prova <span class="tbc">[da confermare]</span>.</p></div>
+          Per la lezione di prova, che è gratuita, <span class="tbc">[da confermare]</span>.</p></div>
       </details>
       <details>
         <summary>Quanto costa?</summary>
-        <div class="a"><p><span class="tbc">[Da confermare: tessera associativa annuale + quota mensile o annuale, eventuali sconti per fratelli o per chi fa due corsi.]</span></p>
+        <div class="a"><p>La prima lezione è gratuita. Poi <span class="tbc">[da confermare, sono le quote scritte sul sito del Maestro Marini: Kung Fu Shaolin 70 € al mese, Taiji e Qi Gong 60 € al mese; 5 € in meno al mese pagando l'anno in due rate, 10 € in meno pagandolo tutto insieme. Tessera associativa a parte?]</span></p>
           <p>Scrivici e ti mandiamo il dettaglio per il corso che ti interessa.</p></div>
       </details>
       <details>
@@ -562,18 +622,35 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
     <h2 id="dove-t">Dove ci alleniamo</h2>
     <div class="where">
       <div>
-        <p class="addr">Palestra delle scuole medie Paolo Orsi<br>Via Tommaseo 6, Rovereto</p>
-        <p style="margin-top:1rem"><span class="tbc">[Da confermare: ingresso della palestra e dove si parcheggia.]</span></p>
+        <p class="addr">Via Savioli 5<br>38068 Rovereto (TN)</p>
+        <p style="margin-top:1rem"><span class="tbc">[Da confermare: nome della palestra, da che parte si entra e dove si parcheggia.]</span></p>
         <div class="cta-row">
-          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Scuola+media+Paolo+Orsi+Via+Tommaseo+Rovereto" target="_blank" rel="noopener">Apri la mappa</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Savioli+5+Rovereto" target="_blank" rel="noopener">Apri la mappa</a>
         </div>
       </div>
       <dl>
-        <div><dt>Telefono</dt><dd><a href="tel:+393392867099">339 286 7099</a></dd></div>
-        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/393392867099">339 286 7099</a></dd></div>
+        <div><dt>Prenotazioni</dt><dd><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a></dd></div>
+        <div><dt>Informazioni</dt><dd><a href="tel:+393534196122">353 419 6122</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:adaorovereto@gmail.com">adaorovereto@gmail.com</a></dd></div>
         <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Kung Fu Rovereto</a></dd></div>
-        <div><dt>Email</dt><dd><span class="tbc">[da confermare]</span></dd></div>
       </dl>
+    </div>
+  </div>
+</section>
+
+<section class="dona" id="5x1000" aria-labelledby="dona-t">
+  <div class="wrap dona-grid">
+    <div>
+      <h2 id="dona-t">Il tuo 5x1000 aiuta i bambini a fare sport</h2>
+      <p>Con il 5x1000 l'Accademia paga il corso e la divisa ai bambini senza famiglia o in condizioni difficili.
+        A te non costa niente: è una parte delle tasse che paghi già.</p>
+    </div>
+    <div class="cf">
+      <span class="k">Codice fiscale dell'Accademia</span>
+      <span class="num" id="cf-num">94039310225</span>
+      <button class="btn btn-seal btn-sm" type="button" id="cf-copy">Copia il codice</button>
+      <small>Nella dichiarazione dei redditi firma nel riquadro delle associazioni sportive dilettantistiche
+        e scrivi questo numero.</small>
     </div>
   </div>
 </section>
@@ -582,8 +659,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   <div class="wrap close-grid">
     <span class="brush" aria-hidden="true" lang="zh-Hans">太极</span>
     <div>
-      <h2 id="close-t">La prima lezione si prenota con un messaggio</h2>
-      <p>Dicci che corso ti incuriosisce e per chi è. Il resto lo vediamo in palestra.</p>
+      <h2 id="close-t">La prima lezione è gratuita</h2>
+      <p>Dicci che corso ti incuriosisce e per chi è: si prenota con un messaggio. Il resto lo vediamo in palestra.</p>
       <div class="cta-row">
         <a class="btn btn-seal" href="#prova">Prenota una prova</a>
         <a class="btn btn-line" href="tel:+393392867099">Chiama ora</a>
@@ -597,9 +674,14 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><b>Accademia delle Discipline Arti Orientali A.S.D.</b>Kung Fu Shaolin, Taiji Quan, Qi Gong e difesa personale a Rovereto dal 2012.</div>
-      <div><b>Corsi</b>Palestra scuole medie Paolo Orsi<br>Via Tommaseo 6, 38068 Rovereto (TN)</div>
-      <div><b>Contatti</b><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a><br><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Facebook</a></div>
+      <div><b>Accademia delle Discipline Arti Orientali A.S.D.</b>Kung Fu Shaolin, Taiji, Qi Gong e arti marziali da combattimento a Rovereto dal 2012.</div>
+      <div><b>Corsi</b>Via Savioli 5<br>38068 Rovereto (TN)</div>
+      <div><b>Contatti</b><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a><br><a href="mailto:adaorovereto@gmail.com">adaorovereto@gmail.com</a><br><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+    <div class="affil">
+      <img class="round" src="assets/img/logo-adao-128.webp" width="128" height="128" alt="Logo dell'Accademia delle Discipline Arti Orientali" loading="lazy">
+      <img src="assets/img/logo-asi-coni.webp" width="640" height="220" alt="ASI Associazioni Sportive Sociali Italiane, ente di promozione sportiva riconosciuto dal CONI" loading="lazy">
+      <span>Affiliata ad ASI, ente di promozione sportiva riconosciuto dal CONI.</span>
     </div>
     <div class="legal">
       <span>Sede legale: Viale Trento 33, 38068 Rovereto (TN)</span>
@@ -615,6 +697,19 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 </div>
 
 <script>
+/* 5x1000: copia il codice fiscale */
+(function () {
+  var b = document.getElementById("cf-copy");
+  if (!b) return;
+  if (!navigator.clipboard) { b.hidden = true; return; }
+  b.addEventListener("click", function () {
+    navigator.clipboard.writeText("94039310225").then(function () {
+      b.textContent = "Copiato";
+      setTimeout(function () { b.textContent = "Copia il codice"; }, 2000);
+    });
+  });
+})();
+
 /* Modulo prova → WhatsApp col messaggio già scritto. Nessun server, nessun dato salvato. */
 (function () {
   var form = document.getElementById("prova-form");

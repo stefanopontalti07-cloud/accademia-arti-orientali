@@ -253,6 +253,10 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
   padding:1.1rem;color:var(--stone);aspect-ratio:4/5;
 }
 .ph.wide{grid-column:1/-1;aspect-ratio:16/9}
+.foto{margin:0}.foto.wide{grid-column:1/-1}
+.foto img{display:block;width:100%;height:auto;border-radius:4px}
+.foto figcaption{font-size:.86rem;color:var(--stone);margin-top:.4rem}
+.video-fb{grid-column:1/-1;margin:0;font-size:.95rem}
 .ph b{display:block;font-family:var(--serif);font-weight:400;font-size:1.1rem;color:var(--ink);margin-bottom:.25rem}
 .ph small{font-size:.86rem;display:block;max-width:32ch}
 
@@ -354,7 +358,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   "@type":"SportsClub",
   "name":"Accademia delle Discipline Arti Orientali A.S.D.",
   "alternateName":"Kung Fu Rovereto",
-  "description":"Associazione sportiva dilettantistica di Rovereto: Kung Fu Shaolin, Taiji e Qi Gong col Maestro Simone Marini, arti marziali da combattimento con Pasquale Pentassuglia.",
+  "description":"Associazione sportiva dilettantistica di Rovereto: Kung Fu Shaolin, Taiji e Qi Gong col Maestro Simone Marini, Muay Thai e Kick Boxing K1 con Pasquale Pentassuglia.",
   "url":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/",
   "logo":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/assets/img/logo-adao-320.webp",
   "telephone":"+39 339 286 7099",
@@ -383,7 +387,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   <div class="bar">
     <a class="mark" href="#top" aria-label="Accademia delle Discipline Arti Orientali, torna su">
       <img class="logo" src="assets/img/logo-adao-128.webp" width="128" height="128" alt="">
-      <span class="name">Accademia Arti Orientali<small>Kung Fu e Taiji a Rovereto</small></span>
+      <span class="name">Accademia Discipline Arti Orientali<small>Kung Fu e Taiji a Rovereto</small></span>
     </a>
     <nav aria-label="Sezioni">
       <a href="#corsi">Corsi</a>
@@ -412,7 +416,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
       <dl class="facts">
         <div><dt>Dove</dt><dd>Via Savioli 5, Rovereto</dd></div>
         <div><dt>Quando</dt><dd>Martedì e giovedì dalle 19:15, mercoledì e venerdì il combattimento</dd></div>
-        <div><dt>Per chi</dt><dd>Taiji per tutte le età, Kung Fu Shaolin dai 14 anni</dd></div>
+        <div><dt>Per chi</dt><dd>Taiji per tutte le età, Kung Fu Shaolin dai 14 anni, combattimento dai 16</dd></div>
       </dl>
     </div>
     <div class="scroll-v" aria-hidden="true">
@@ -464,9 +468,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
     <div class="also">
       <h3>E poi</h3>
       <dl>
-        <div><dt>Arti marziali da combattimento</dt><dd>Mercoledì e venerdì, con l'istruttore Pasquale Pentassuglia. <span class="tbc">[da confermare: orario, età e discipline del corso]</span></dd></div>
+        <div><dt>Arti marziali da combattimento</dt><dd>Muay Thai e Kick Boxing K1, con l'istruttore Pasquale Pentassuglia: mercoledì 21:00 – 22:30 e venerdì 17:30 – 19:30, dai 16 anni in su.</dd></div>
         <div><dt>Seminari e campo estivo</dt><dd>Durante l'anno, seminari di mezza giornata su un tema solo: acrobatica, potenza interna, combattimento libero. A luglio il campo estivo. <span class="tbc">[da confermare: date della stagione 2026/27]</span></dd></div>
-        <div><dt>Corso bambini</dt><dd><span class="tbc">[da confermare: c'è quest'anno un corso per i più piccoli? Se no, questa riga si toglie]</span></dd></div>
       </dl>
     </div>
 
@@ -487,7 +490,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         <tbody>
           <tr><th scope="row">Taiji Shaolin e Qi Gong<small>tutte le età · M° Simone Marini</small></th><td data-k="Giorni">Martedì e giovedì</td><td data-k="Orario">19:15 – 20:15</td></tr>
           <tr><th scope="row">Kung Fu Shaolin<small>adulti, dai 14 anni · M° Simone Marini</small></th><td data-k="Giorni">Martedì e giovedì</td><td data-k="Orario">20:15 – 21:45</td></tr>
-          <tr><th scope="row">Arti marziali da combattimento<small>Pasquale Pentassuglia</small></th><td data-k="Giorni">Mercoledì e venerdì</td><td data-k="Orario"><span class="tbc">[orario]</span></td></tr>
+          <tr><th scope="row">Muay Thai e Kick Boxing K1<small>dai 16 anni · Pasquale Pentassuglia</small></th><td data-k="Giorni">Mercoledì</td><td data-k="Orario">21:00 – 22:30</td></tr>
+          <tr><th scope="row">Muay Thai e Kick Boxing K1<small>dai 16 anni · Pasquale Pentassuglia</small></th><td data-k="Giorni">Venerdì</td><td data-k="Orario">17:30 – 19:30</td></tr>
         </tbody>
       </table>
 
@@ -512,7 +516,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
           <select id="corso" name="corso">
             <option>Taiji Shaolin e Qi Gong</option>
             <option>Kung Fu Shaolin</option>
-            <option>Arti marziali da combattimento</option>
+            <option>Muay Thai e Kick Boxing K1 (dai 16 anni)</option>
             <option>Non lo so ancora, consigliatemi voi</option>
           </select>
         </div>
@@ -564,7 +568,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         <div class="teacher">
           <h3>Pasquale Pentassuglia</h3>
           <span class="role">Istruttore di arti marziali da combattimento</span>
-          <p><span class="tbc">[da confermare: discipline, anni di pratica, qualifiche]</span></p>
+          <p>Segue il corso di Muay Thai e Kick Boxing K1, il mercoledì sera e il venerdì pomeriggio.</p>
         </div>
       </div>
       <div class="who">
@@ -572,9 +576,10 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
       </div>
     </div>
     <div class="photos">
-      <div class="ph wide"><b>Foto: una lezione in palestra</b><small>Il gruppo che si allena, anche di spalle. È la foto che fa capire tutto.</small></div>
-      <div class="ph"><b>Foto: il Maestro Marini</b><small>Durante una forma o mentre corregge un allievo.</small></div>
+      <figure class="foto wide"><img src="assets/img/marini-bandiera-1200.webp" srcset="assets/img/marini-bandiera-600.webp 600w, assets/img/marini-bandiera-1200.webp 1200w" sizes="(max-width:860px) 92vw, 45vw" width="1200" height="800" alt="Il Maestro Simone Marini, nella divisa arancione, fa la bandiera orizzontale aggrappato alla spalliera della palestra" loading="lazy" decoding="async"><figcaption>Il Maestro Simone Marini alla spalliera.</figcaption></figure>
+      <div class="ph"><b>Foto: una lezione in palestra</b><small>Il gruppo di adulti che si allena, anche di spalle.</small></div>
       <div class="ph"><b>Foto: Pasquale Pentassuglia</b><small>Al corso di combattimento del mercoledì o del venerdì.</small></div>
+      <p class="video-fb"><a href="https://www.facebook.com/reel/1144006468181265" target="_blank" rel="noopener">Guarda un allenamento in palestra</a> (video su Facebook)</p>
     </div>
   </div>
 </section>
@@ -590,8 +595,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
       </details>
       <details>
         <summary>Da che età si può cominciare?</summary>
-        <div class="a"><p>Il Taiji e il Qi Gong sono per tutte le età. Il corso di Kung Fu Shaolin è per adulti, e si entra dai 14 anni.
-          <span class="tbc">[da confermare: corso per i bambini più piccoli]</span></p></div>
+        <div class="a"><p>Il Taiji e il Qi Gong sono per tutte le età. Il corso di Kung Fu Shaolin è per adulti, e si entra dai 14 anni; Muay Thai e Kick Boxing K1 dai 16.
+          Quest'anno non c'è un corso per i bambini.</p></div>
       </details>
       <details>
         <summary>Il Kung Fu è pericoloso?</summary>
@@ -623,7 +628,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
     <div class="where">
       <div>
         <p class="addr">Via Savioli 5<br>38068 Rovereto (TN)</p>
-        <p style="margin-top:1rem"><span class="tbc">[Da confermare: nome della palestra, da che parte si entra e dove si parcheggia.]</span></p>
+        <p style="margin-top:1rem"><b>Palestra Orsi</b>: si entra da Via Savioli. Si parcheggia nel cortile della palestra.</p>
         <div class="cta-row">
           <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Savioli+5+Rovereto" target="_blank" rel="noopener">Apri la mappa</a>
         </div>

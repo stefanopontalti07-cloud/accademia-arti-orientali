@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* anteprima del colore: aggiungendo ?colore=arancione al link la pagina passa all'arancione */
+if(/[?&]colore=arancione/.test(location.search))document.documentElement.setAttribute('data-colore','arancione');
+</script>
 <title>Kung Fu Shaolin e Taiji Quan a Rovereto — Accademia delle Discipline Arti Orientali</title>
 <meta name="description" content="Kung Fu Shaolin, Taiji e Qi Gong a Rovereto, in Via Savioli 5: martedì e giovedì sera col Maestro Simone Marini, arti marziali da combattimento mercoledì e venerdì. Prima lezione gratuita.">
 <!-- PROTOTIPO: noindex finché non c'è il dominio vero e il sì dell'Accademia. Al lancio si toglie
@@ -43,9 +46,11 @@
   --paper:#ECEEEA;
   --paper-2:#E0E3DE;
   --stone:#565D58;
-  --seal:#B8321F;
-  --seal-hover:#9C2917;
-  --seal-bright:#E0553C;
+  /* rosso (versione di base). L'arancione si vede aggiungendo ?colore=arancione al link */
+  --seal:#C8102E;
+  --seal-hover:#A00D25;
+  --seal-bright:#FF5A5F;
+  --seal-bright-rgb:255,90,95;
   --on-ink:#ECEEEA;
   --on-ink-dim:#B4BBB5;
   --line:#CDD2CC;
@@ -62,6 +67,7 @@
   --pad:clamp(1rem,5vw,4.5rem);
   --wide:76rem;
 }
+html[data-colore=arancione]{--seal:#B33A08;--seal-hover:#8F2D05;--seal-bright:#FB923C;--seal-bright-rgb:251,146,60}
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -106,7 +112,7 @@ p{margin:0}
 .mark{display:flex;align-items:center;gap:.8rem;color:var(--on-ink);text-decoration:none;margin-right:auto;min-width:0}
 .seal{display:grid;place-items:center;flex:none;background:var(--seal);color:var(--paper);border-radius:4px}
 .mark .seal{width:2.6rem;height:2.6rem;font-size:1.9rem;padding-top:.12em}
-.mark .name{font-family:var(--serif);font-size:1.05rem;line-height:1.15}
+.mark .name{font-family:var(--serif);font-size:1.15rem;line-height:1.15}
 .mark .name small{display:block;font-family:var(--sans);font-size:.78rem;color:var(--on-ink-dim);letter-spacing:.01em;margin-top:.1rem}
 .site nav{display:flex;gap:1.6rem}
 .site nav a{color:var(--on-ink);text-decoration:none;font-size:.95rem;font-weight:500;padding-block:.35rem;border-bottom:1.5px solid transparent;transition:border-color 200ms var(--ease-out-quart)}
@@ -230,7 +236,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 /* il pallino vero resta per tastiera e lettori di schermo; si tocca l'etichetta intera */
 .choice input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
 .choice label::before{content:"";flex:none;width:1rem;height:1rem;border-radius:50%;border:1.5px solid var(--on-ink-dim);transition:border-width 150ms var(--ease-out-quart),border-color 150ms var(--ease-out-quart)}
-.choice label:has(input:checked){border-color:var(--seal-bright);background:rgba(224,85,60,.12)}
+.choice label:has(input:checked){border-color:var(--seal-bright);background:rgba(var(--seal-bright-rgb),.12)}
 .choice label:has(input:checked)::before{border:5px solid var(--seal-bright)}
 .choice label:has(input:focus-visible){outline:2.5px solid var(--seal-bright);outline-offset:3px}
 .choice label{position:relative}
@@ -307,7 +313,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 }
 
 /* logo vero dell'Accademia (dal PDF mandato da Emanuele Losapio il 23/11/2026) */
-.mark .logo{width:2.9rem;height:2.9rem;flex:none;border-radius:50%;display:block}
+.mark .logo{width:4.6rem;height:4.6rem;flex:none;border-radius:50%;display:block}
+@media (max-width:520px){.mark .logo{width:3.6rem;height:3.6rem}}
 
 /* le due tavole dei loro post Facebook (agosto 2026), senza il fondo bianco */
 .way-fig{margin:0 0 1.5rem;aspect-ratio:740/515}
@@ -343,8 +350,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 
 /* affiliazioni nel piede */
 .affil{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line-dark)}
-.affil img{display:block;height:3.6rem;width:auto;background:#fff;border-radius:4px;padding:.4rem .6rem}
-.affil img.round{border-radius:50%;padding:0;width:3.6rem;background:none}
+.affil img{display:block;height:6rem;width:auto;background:#fff;border-radius:4px;padding:.4rem .6rem}
+.affil img.round{border-radius:50%;padding:0;width:6rem;background:none}
 .affil span{max-width:34ch}
 
 /* segnaposto da far confermare: si vedono apposta */
@@ -361,6 +368,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   "description":"Associazione sportiva dilettantistica di Rovereto: Kung Fu Shaolin, Taiji e Qi Gong col Maestro Simone Marini, Muay Thai e Kick Boxing K1 con Pasquale Pentassuglia.",
   "url":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/",
   "logo":"https://stefanopontalti07-cloud.github.io/accademia-arti-orientali/assets/img/logo-adao-320.webp",
+  "sameAs":["https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/"],
   "telephone":"+39 339 286 7099",
   "email":"adaorovereto@gmail.com",
   "foundingDate":"2012",
@@ -375,7 +383,6 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
   },
   "areaServed":["Rovereto","Vallagarina","Villa Lagarina","Isera","Volano","Mori"],
   "memberOf":{"@type":"Organization","name":"ASI - Associazioni Sportive Sociali Italiane"},
-  "sameAs":["https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/"],
   "sport":["Kung Fu Shaolin","Taiji Quan","Qi Gong","Arti marziali da combattimento"]
 }
 </script>
@@ -386,7 +393,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
 <header class="site">
   <div class="bar">
     <a class="mark" href="#top" aria-label="Accademia delle Discipline Arti Orientali, torna su">
-      <img class="logo" src="assets/img/logo-adao-128.webp" width="128" height="128" alt="">
+      <img class="logo" src="assets/img/logo-adao-320.webp" width="320" height="320" alt="">
       <span class="name">Accademia Discipline Arti Orientali<small>Kung Fu e Taiji a Rovereto</small></span>
     </a>
     <nav aria-label="Sezioni">
@@ -577,6 +584,8 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
     </div>
     <div class="photos">
       <figure class="foto wide"><img src="assets/img/marini-bandiera-1200.webp" srcset="assets/img/marini-bandiera-600.webp 600w, assets/img/marini-bandiera-1200.webp 1200w" sizes="(max-width:860px) 92vw, 45vw" width="1200" height="800" alt="Il Maestro Simone Marini, nella divisa arancione, fa la bandiera orizzontale aggrappato alla spalliera della palestra" loading="lazy" decoding="async"><figcaption>Il Maestro Simone Marini alla spalliera.</figcaption></figure>
+      <figure class="foto"><img src="assets/img/lezione-ragazzi-1-960.webp" srcset="assets/img/lezione-ragazzi-1-480.webp 480w, assets/img/lezione-ragazzi-1-960.webp 960w" sizes="(max-width:860px) 46vw, 22vw" width="960" height="720" alt="Due maestri in divisa arancione e grigia e un gruppo di ragazzi in maglietta arancione che si muovono nella palestra" loading="lazy" decoding="async"><figcaption>Una lezione con i ragazzi.</figcaption></figure>
+      <figure class="foto"><img src="assets/img/lezione-ragazzi-2-960.webp" srcset="assets/img/lezione-ragazzi-2-480.webp 480w, assets/img/lezione-ragazzi-2-960.webp 960w" sizes="(max-width:860px) 46vw, 22vw" width="960" height="720" alt="Il Maestro e i ragazzi in fila, con le mani in saluto, all'inizio della lezione" loading="lazy" decoding="async"><figcaption>Il saluto all'inizio della lezione.</figcaption></figure>
       <div class="ph"><b>Foto: una lezione in palestra</b><small>Il gruppo di adulti che si allena, anche di spalle.</small></div>
       <div class="ph"><b>Foto: Pasquale Pentassuglia</b><small>Al corso di combattimento del mercoledì o del venerdì.</small></div>
       <p class="video-fb"><a href="https://www.facebook.com/reel/1144006468181265" target="_blank" rel="noopener">Guarda un allenamento in palestra</a> (video su Facebook)</p>
@@ -637,7 +646,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
         <div><dt>Prenotazioni</dt><dd><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a></dd></div>
         <div><dt>Informazioni</dt><dd><a href="tel:+393534196122">353 419 6122</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:adaorovereto@gmail.com">adaorovereto@gmail.com</a></dd></div>
-        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Kung Fu Rovereto</a></dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Accademia delle Discipline Arti Orientali</a></dd></div>
       </dl>
     </div>
   </div>
@@ -684,7 +693,7 @@ footer .legal{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--lin
       <div><b>Contatti</b><a href="tel:+393392867099">339 286 7099</a> · <a href="https://wa.me/393392867099">WhatsApp</a><br><a href="mailto:adaorovereto@gmail.com">adaorovereto@gmail.com</a><br><a href="https://www.facebook.com/KungFuRoveretoScuolaDiKungFuShaolinETaijiQuan/" target="_blank" rel="noopener">Facebook</a></div>
     </div>
     <div class="affil">
-      <img class="round" src="assets/img/logo-adao-128.webp" width="128" height="128" alt="Logo dell'Accademia delle Discipline Arti Orientali" loading="lazy">
+      <img class="round" src="assets/img/logo-adao-320.webp" width="320" height="320" alt="Logo dell'Accademia delle Discipline Arti Orientali" loading="lazy">
       <img src="assets/img/logo-asi-coni.webp" width="640" height="220" alt="ASI Associazioni Sportive Sociali Italiane, ente di promozione sportiva riconosciuto dal CONI" loading="lazy">
       <span>Affiliata ad ASI, ente di promozione sportiva riconosciuto dal CONI.</span>
     </div>
